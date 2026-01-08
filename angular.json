@@ -119,6 +119,10 @@
           }
         }
       }
-    }},
-  "defaultProject": "advanced-js-demo"
+    }
+  },
+  "defaultProject": "advanced-js-demo",
+  "cli": {
+    "analytics": false
+  }
 }
